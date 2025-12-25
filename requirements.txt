@@ -1,0 +1,24 @@
+# Core scientific computing
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Gradient Boosting
+xgboost
+lightgbm
+
+# Deep Learning
+tensorflow
+
+# Graph Neural Networks
+torch
+torch-geometric
+
+# Graph utilities
+networkx
